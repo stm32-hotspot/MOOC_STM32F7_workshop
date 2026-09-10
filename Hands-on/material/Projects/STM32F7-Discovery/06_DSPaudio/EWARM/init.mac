@@ -1,0 +1,14 @@
+execUserSetup()
+{
+ 
+}
+
+myMemorySave()
+{  
+	__message "save start";
+	__memorySave("left", "(char*)(left +length)-1 ", "intel-extended", "$PROJ_DIR$\\left.hex");
+	__memorySave("right", "(char*)(right +length)-1 ", "intel-extended", "$PROJ_DIR$\\right.hex");
+	__memorySave("leftFFT", "(char*)(leftFFT +length)-1 ", "intel-extended", "$PROJ_DIR$\\leftFFT.hex");
+	__memorySave("corr", "(char*)(corr + 2*length)-1 ", "intel-extended", "$PROJ_DIR$\\corr.hex");
+	__message "save end";
+}

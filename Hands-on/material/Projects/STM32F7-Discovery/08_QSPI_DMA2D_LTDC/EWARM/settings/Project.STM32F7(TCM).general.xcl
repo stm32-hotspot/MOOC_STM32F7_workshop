@@ -1,0 +1,15 @@
+"C:\Program Files (x86)\IAR Systems\Embedded Workbench 7.3\arm\bin\armproc.dll" 
+
+"C:\Program Files (x86)\IAR Systems\Embedded Workbench 7.3\arm\bin\armstlink2.dll" 
+
+"C:\trainings\15_F7_seminar\handson\Projects\STM32F7-Discovery\08_QSPI_DMA2D_LTDC\EWARM\STM32F7(TCM)\Exe\Project.out" 
+
+--plugin "C:\Program Files (x86)\IAR Systems\Embedded Workbench 7.3\arm\bin\armbat.dll" 
+
+--device_macro "C:\Program Files (x86)\IAR Systems\Embedded Workbench 7.3\arm\config\debugger\ST\STM32F7xx.dmac" 
+
+--flash_loader "C:\trainings\15_F7_seminar\handson\Projects\STM32F7-Discovery\08_QSPI_DMA2D_LTDC\EWARM\..\..\..\..\IAR_QSPI_loader\config\flashloader\ST\FlashSTM32F7xx_DISCO_QSPI.board" 
+
+
+
+

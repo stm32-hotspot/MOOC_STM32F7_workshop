@@ -1,0 +1,15 @@
+"C:\Program Files (x86)\IAR Systems\Embedded Workbench 7.2_3\arm\bin\armproc.dll" 
+
+"C:\Program Files (x86)\IAR Systems\Embedded Workbench 7.2_3\arm\bin\armstlink.dll" 
+
+"C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\Hands_on\Projects\STM32F7-Discovery\07_Scope\EWARM\Scope FW F7 Configuration/Exe\Scope FW F7 Configuration.out" 
+
+--plugin "C:\Program Files (x86)\IAR Systems\Embedded Workbench 7.2_3\arm\bin\armbat.dll" 
+
+--device_macro "C:\Program Files (x86)\IAR Systems\Embedded Workbench 7.2_3\arm\config\debugger\ST\STM32F4xx.dmac" 
+
+--flash_loader "C:\Program Files (x86)\IAR Systems\Embedded Workbench 7.2_3\arm\config\flashloader\ST\FlashSTM32F756xG.board" 
+
+
+
+

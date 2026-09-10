@@ -1,0 +1,12 @@
+WS:  0, ART: ON , D_cache: OFF, I_cache: OFF
+System Clock:  16000000, cycles: 0
+Running from address:   0x00202955 
+Data array1 at address: 0x20003E98 
+Compiler IAR, ver: 7040007
+WS:  0, ART: ON , D_cache: OFF, I_cache: OFF
+System Clock:  16000000, cycles: 0
+Running from address:   0x00202955 
+Data array1 at address: 0x20003E98 
+Compiler IAR, ver: 7040007
+->CPU cycles spent for sum of 500 values : 1023 cycles
+

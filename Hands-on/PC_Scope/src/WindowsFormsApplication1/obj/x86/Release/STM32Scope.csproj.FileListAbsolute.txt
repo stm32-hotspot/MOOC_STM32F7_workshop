@@ -1,0 +1,9 @@
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\bin\Release\STM32Scope.exe
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\bin\Release\STM32Scope.pdb
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\bin\Release\LibUsbDotNet.dll
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\obj\x86\Release\STM32Scope.csprojResolveAssemblyReference.cache
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\obj\x86\Release\WindowsFormsApplication1.Form1.resources
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\obj\x86\Release\STM32Scope.Properties.Resources.resources
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\obj\x86\Release\STM32Scope.csproj.GenerateResource.Cache
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\obj\x86\Release\STM32Scope.exe
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\obj\x86\Release\STM32Scope.pdb

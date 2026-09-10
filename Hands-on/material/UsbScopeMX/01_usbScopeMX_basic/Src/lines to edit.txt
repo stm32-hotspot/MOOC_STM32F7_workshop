@@ -1,0 +1,70 @@
+*************
+main.c
+*************
+
+line 49
+// short aData0[1000]; 
+line 50
+// uint8_t AdcConversionDone = 0;
+line 114
+/*
+      //check if  ADC conversion is done
+    if(AdcConversionDone>0){
+      //CDC strucuture, where we check if the USB is transmithink
+      USBD_CDC_HandleTypeDef   *hcdc;
+      // if USB ready, and sent previous data we start transmitting
+      if(hUsbDeviceFS.dev_state == USBD_STATE_CONFIGURED && (hcdc = hUsbDeviceFS.pClassData) != 0 && hcdc->TxState == 0){
+		//send data over usb, we have 1000 16bit samples which is 2000bytes
+        CDC_Transmit_FS((uint8_t*)aData0,2000);
+		//indicate that after we receive new data we can send more
+        AdcConversionDone=0;
+      }
+    }
+  }
+  */
+
+line 268
+/*
+void HAL_ADC_ConvCpltCallback(ADC_HandleTypeDef* hadc)
+{
+  AdcConversionDone=1;
+}
+*/
+  
+line 39
+// #include "usbd_cdc_if.h"
+
+line 99
+  /*start ADC sampling into buffer*/
+// HAL_ADC_Start_DMA(&hadc3, (uint32_t*)aData0, 1000);
+  /*start TIM which triggers ADC conversions*/
+// HAL_TIM_OC_Start(&htim2,TIM_CHANNEL_2);
+
+
+*************
+usbd_cdc_if.c
+*************
+
+line 71
+// uint8_t tempbuf[7];
+
+line 199
+/* tempbuf[0]=pbuf[0];
+    tempbuf[1]=pbuf[1];
+    tempbuf[2]=pbuf[2];
+    tempbuf[3]=pbuf[3];
+    tempbuf[4]=pbuf[4];
+    tempbuf[5]=pbuf[5];
+    tempbuf[6]=pbuf[6];
+    break; */
+	
+line 209
+/* pbuf[0]=tempbuf[0];
+    pbuf[1]=tempbuf[1];
+    pbuf[2]=tempbuf[2];
+    pbuf[3]=tempbuf[3];
+    pbuf[4]=tempbuf[4];
+    pbuf[5]=tempbuf[5];
+    pbuf[6]=tempbuf[6];
+    break;
+	*/

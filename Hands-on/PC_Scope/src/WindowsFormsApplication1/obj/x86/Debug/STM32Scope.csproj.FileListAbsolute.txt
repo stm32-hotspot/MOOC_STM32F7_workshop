@@ -1,0 +1,63 @@
+c:\trainings\_14_isarel\ScopePC\WindowsFormsApplication1\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.exe
+c:\trainings\_14_isarel\ScopePC\WindowsFormsApplication1\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.pdb
+c:\trainings\_14_isarel\ScopePC\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe
+c:\trainings\_14_isarel\ScopePC\WindowsFormsApplication1\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.pdb
+c:\trainings\_14_isarel\ScopePC\WindowsFormsApplication1\WindowsFormsApplication1\obj\x86\Debug\ResolveAssemblyReference.cache
+c:\trainings\_14_isarel\ScopePC\WindowsFormsApplication1\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.Form1.resources
+c:\trainings\_14_isarel\ScopePC\WindowsFormsApplication1\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.Properties.Resources.resources
+c:\trainings\_14_isarel\ScopePC\WindowsFormsApplication1\WindowsFormsApplication1\obj\x86\Debug\GenerateResource.read.1.tlog
+c:\trainings\_14_isarel\ScopePC\WindowsFormsApplication1\WindowsFormsApplication1\obj\x86\Debug\GenerateResource.write.1.tlog
+c:\trainings\_14_isarel\ScopePCsvn\Scope PC\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.exe
+c:\trainings\_14_isarel\ScopePCsvn\Scope PC\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.pdb
+c:\trainings\_14_isarel\ScopePCsvn\Scope PC\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe
+c:\trainings\_14_isarel\ScopePCsvn\Scope PC\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.pdb
+c:\trainings\_14_isarel\ScopePCsvn\Scope PC\WindowsFormsApplication1\obj\x86\Debug\ResolveAssemblyReference.cache
+c:\trainings\_14_isarel\ScopePCsvn\Scope PC\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.Form1.resources
+c:\trainings\_14_isarel\ScopePCsvn\Scope PC\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.Properties.Resources.resources
+c:\trainings\_14_isarel\ScopePCsvn\Scope PC\WindowsFormsApplication1\obj\x86\Debug\GenerateResource.read.1.tlog
+c:\trainings\_14_isarel\ScopePCsvn\Scope PC\WindowsFormsApplication1\obj\x86\Debug\GenerateResource.write.1.tlog
+C:\Projects\F4_OSC\Scope PC\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.exe
+C:\Projects\F4_OSC\Scope PC\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.pdb
+C:\Projects\F4_OSC\Scope PC\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.exe
+C:\Projects\F4_OSC\Scope PC\WindowsFormsApplication1\bin\Debug\WindowsFormsApplication1.pdb
+C:\Projects\F4_OSC\Scope PC\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.csprojResolveAssemblyReference.cache
+C:\Projects\F4_OSC\Scope PC\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.Form1.resources
+C:\Projects\F4_OSC\Scope PC\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.Properties.Resources.resources
+C:\Projects\F4_OSC\Scope PC\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.csproj.GenerateResource.Cache
+C:\Projects\F4_OSC\Scope PC\WindowsFormsApplication1\bin\Debug\LibUsbDotNet.dll
+C:\STM32\_osciloscope\Scope PC\WindowsFormsApplication1\bin\Debug\STM32Scope.exe
+C:\STM32\_osciloscope\Scope PC\WindowsFormsApplication1\bin\Debug\STM32Scope.pdb
+C:\STM32\_osciloscope\Scope PC\WindowsFormsApplication1\bin\Debug\LibUsbDotNet.dll
+C:\STM32\_osciloscope\Scope PC\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.csprojResolveAssemblyReference.cache
+C:\STM32\_osciloscope\Scope PC\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.Form1.resources
+C:\STM32\_osciloscope\Scope PC\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.Properties.Resources.resources
+C:\STM32\_osciloscope\Scope PC\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.csproj.GenerateResource.Cache
+C:\STM32\_osciloscope\Scope PC\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.exe
+C:\STM32\_osciloscope\Scope PC\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.pdb
+d:\Radek\2015_04_10_F4_F7_Scope\Scope PC\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.exe
+d:\Radek\2015_04_10_F4_F7_Scope\Scope PC\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.pdb
+d:\Radek\2015_04_10_F4_F7_Scope\Scope PC\WindowsFormsApplication1\bin\Debug\STM32Scope.exe
+d:\Radek\2015_04_10_F4_F7_Scope\Scope PC\WindowsFormsApplication1\bin\Debug\STM32Scope.pdb
+d:\Radek\2015_04_10_F4_F7_Scope\Scope PC\WindowsFormsApplication1\bin\Debug\LibUsbDotNet.dll
+d:\Radek\2015_04_10_F4_F7_Scope\Scope PC\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.Form1.resources
+d:\Radek\2015_04_10_F4_F7_Scope\Scope PC\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.Properties.Resources.resources
+d:\Radek\2015_04_10_F4_F7_Scope\Scope PC\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.csproj.GenerateResource.Cache
+d:\Radek\2015_04_10_F4_F7_Scope\Scope PC\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.csprojResolveAssemblyReference.cache
+C:\trainings\15_F7_seminar\HandsOnSVN_codex\PC_Scope\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.exe
+C:\trainings\15_F7_seminar\HandsOnSVN_codex\PC_Scope\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.pdb
+C:\trainings\15_F7_seminar\HandsOnSVN_codex\PC_Scope\WindowsFormsApplication1\bin\Debug\STM32Scope.exe
+C:\trainings\15_F7_seminar\HandsOnSVN_codex\PC_Scope\WindowsFormsApplication1\bin\Debug\STM32Scope.pdb
+C:\trainings\15_F7_seminar\HandsOnSVN_codex\PC_Scope\WindowsFormsApplication1\bin\Debug\LibUsbDotNet.dll
+C:\trainings\15_F7_seminar\HandsOnSVN_codex\PC_Scope\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.csprojResolveAssemblyReference.cache
+C:\trainings\15_F7_seminar\HandsOnSVN_codex\PC_Scope\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.Form1.resources
+C:\trainings\15_F7_seminar\HandsOnSVN_codex\PC_Scope\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.Properties.Resources.resources
+C:\trainings\15_F7_seminar\HandsOnSVN_codex\PC_Scope\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.csproj.GenerateResource.Cache
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.exe
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.pdb
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.csprojResolveAssemblyReference.cache
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\obj\x86\Debug\WindowsFormsApplication1.Form1.resources
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.Properties.Resources.resources
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\obj\x86\Debug\STM32Scope.csproj.GenerateResource.Cache
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\bin\Debug\STM32Scope.exe
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\bin\Debug\STM32Scope.pdb
+C:\trainings\15_F7_seminar\Source\STM32F7_Workshop\PC_Tools\PC_Scope\src\WindowsFormsApplication1\bin\Debug\LibUsbDotNet.dll

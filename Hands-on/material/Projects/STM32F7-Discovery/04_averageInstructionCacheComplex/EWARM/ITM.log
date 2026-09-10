@@ -1,0 +1,8 @@
+Running from address:   0x000000B1 
+Data array1 at address: 0x20008098 
+Data array2 at address: 0x200088A4 
+Compiler IAR, ver: 7050001 
+ CPU cycles spent for sum of 500 values 
+WS:  6, ART: ON , D_cache: OFF, I_cache: ON 
+ System Clock: 200000000, cycles: 3526
+ result of computation  : 11760488
