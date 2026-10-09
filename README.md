@@ -1,7 +1,7 @@
 # MOOC STM32F7 workshop
 
-WARNING  : 
-- This material has been created in 2019 and is delivered as it is.
+Disclaimer: 
+- This material was created in 2019 and is delivered as is.
 - Hands-on\material\Middlewares\ST\STemWin is not available as no more supported.
 - Hands-on\material\Middlewares\ST\STM32_Audio should extracted from X-CUBE-AUDIO
 
